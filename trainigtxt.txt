@@ -1,0 +1,40 @@
+.1 ()=> 	titulo de la app:	TRAINIG SESION. 
+2 ()=>  Para que sirve : sirve para registrar los ejercicios de la sesión de entrenamiento, los sets y repes por set de cada ejercicio básicamente para no perderse.
+3 ()=>  Plataforma : Mobil.
+4 ()=>  Tecnología usada para desarrollar la app : MAUI .NET, visual studio, inteligencia artificial si es necesario.
+5 ()=> Pantalla Principal:
+
+	1. Un canvas donde se muestran los ejercicios añadidos.
+	2. Boton de añadir ejercicio.
+	
+6.()=> Funcionamiento De la App : 
+	
+       ()=> Boton añadir : Cuando le damos al botón aparece una lista de ejercicios posibles ya preestablecida de la cual podremos selecciona el ejercicio que queramos 			dándole con el dedo.
+
+       ()=> Canvas : Cuando añadimos un ejercicio este se muestra en el canvas de esta manera.
+		
+	ejem:	press banca  set 1	set 2       set3
+			    10 reps    8 repes     7 repes. etc 
+		
+		\-> para añadir set se toca con el dedo el label de press banca y entonces aparece a la derecha del ejercicio para escribir las reps y automáticamente se pone el numero de 		set.
+
+		\-> si se presiona se borra automáticamente.
+
+		\-> si se toca el label de set se puede modificar las reps.
+
+ 7.()=> Pasos para desarrollar Training Sesión.
+	-1 -> crear repositorio en GitHub llamado TrainingSesionApp y añadirlo a la carpeta 	del proyecto para poder hacer push.
+	0 -> Crear el proyecto en vs  llamado TrainigSesionApp opcional buscar un icono.
+	1 -> Colocar el botón de Añadir ejercicios.
+	2 -> Colocar el canvas donde mostrar los ejercicios.
+	3 -> Crear  la lista predefinida de ejercicios.
+	4 -> funcionalidad del botón añadir descrita anteriormente.
+	5 -> Canvas se actualiza con los ejercicios añadidios.
+	6 -> tocar el ejercicio para añadir set.
+	7 -> presionar el ejercicio para borrar con todos sus sets.
+	7 -> presionar set para borrar.
+	8 -> tocar set para modificar.
+
+	
+
+	quiero que el texto este centrado que los botones sean un poco menos anchos y que en ved de poner tus entrenamientos pongas tus ejercicios

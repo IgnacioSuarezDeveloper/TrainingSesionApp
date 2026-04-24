@@ -1,0 +1,18 @@
+{
+  "Task": "FastDeploy",
+  "Properties": {
+    "target.prop.ro.product.build.version.sdk": "35",
+    "target.prop.ro.product.cpu.abilist": "arm64-v8a;armeabi-v7a;armeabi",
+    "target.prop.ro.product.manufacturer": "HONOR",
+    "target.prop.ro.product.model": "ABR-LX1",
+    "target.prop.ro.product.cpu.abi": "arm64-v8a",
+    "deploy.error.code": "XA0129",
+    "deploy.tool": "xamarin.cp",
+    "deploy.result": "Failed",
+    "deploy.supports.fastdev": "True",
+    "deploy.systemapp": "False",
+    "deploy.duration.ms": "223901",
+    "pii.deploy.error": "Error al implementar \u201C{0}\u201D.\nEscriba la propiedad MSBuild \u201CEmbedAssembliesIntoApk\u201D en \u201Ctrue\u201D para deshabilitar la implementaci\u00F3n r\u00E1pida en las p\u00E1ginas de propiedades del proyecto Visual Studio o edite el archivo de proyecto en un editor de texto.",
+    "pii.deploy.file": "files/.__override__/arm64-v8a/Xamarin.AndroidX.Lifecycle.Common.Jvm.dll"
+  }
+}

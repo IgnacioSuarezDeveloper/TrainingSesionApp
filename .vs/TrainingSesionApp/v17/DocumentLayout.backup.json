@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nache\\OneDrive\\Escritorio\\TrainingSesionApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CE1DEB-DF70-4506-874D-2D1D89580606}|TrainingSesionApp.csproj|c:\\users\\nache\\onedrive\\escritorio\\trainingsesionapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F4CE1DEB-DF70-4506-874D-2D1D89580606}|TrainingSesionApp.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CE1DEB-DF70-4506-874D-2D1D89580606}|TrainingSesionApp.csproj|c:\\users\\nache\\onedrive\\escritorio\\trainingsesionapp\\set.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CE1DEB-DF70-4506-874D-2D1D89580606}|TrainingSesionApp.csproj|solutionrelative:set.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CE1DEB-DF70-4506-874D-2D1D89580606}|TrainingSesionApp.csproj|c:\\users\\nache\\onedrive\\escritorio\\trainingsesionapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CE1DEB-DF70-4506-874D-2D1D89580606}|TrainingSesionApp.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CE1DEB-DF70-4506-874D-2D1D89580606}|TrainingSesionApp.csproj|c:\\users\\nache\\onedrive\\escritorio\\trainingsesionapp\\exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4CE1DEB-DF70-4506-874D-2D1D89580606}|TrainingSesionApp.csproj|solutionrelative:exercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4CE1DEB-DF70-4506-874D-2D1D89580606}|TrainingSesionApp.csproj|c:\\users\\nache\\onedrive\\escritorio\\trainingsesionapp\\trainigtxt.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{F4CE1DEB-DF70-4506-874D-2D1D89580606}|TrainingSesionApp.csproj|solutionrelative:trainigtxt.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Exercise.cs",
+              "DocumentMoniker": "C:\\Users\\nache\\OneDrive\\Escritorio\\TrainingSesionApp\\Exercise.cs",
+              "RelativeDocumentMoniker": "Exercise.cs",
+              "ToolTip": "C:\\Users\\nache\\OneDrive\\Escritorio\\TrainingSesionApp\\Exercise.cs",
+              "RelativeToolTip": "Exercise.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T17:45:44.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\nache\\OneDrive\\Escritorio\\TrainingSesionApp\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\nache\\OneDrive\\Escritorio\\TrainingSesionApp\\MainPage.xaml.cs",
+              "RelativeToolTip": "MainPage.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T17:43:55.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "trainigtxt.txt",
+              "DocumentMoniker": "C:\\Users\\nache\\OneDrive\\Escritorio\\TrainingSesionApp\\trainigtxt.txt",
+              "RelativeDocumentMoniker": "trainigtxt.txt",
+              "ToolTip": "C:\\Users\\nache\\OneDrive\\Escritorio\\TrainingSesionApp\\trainigtxt.txt",
+              "RelativeToolTip": "trainigtxt.txt",
+              "ViewState": "AgIAABcAAAAAAAAAAAAiwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-24T17:19:14.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\nache\\OneDrive\\Escritorio\\TrainingSesionApp\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MainPage.xaml",
+              "ToolTip": "C:\\Users\\nache\\OneDrive\\Escritorio\\TrainingSesionApp\\MainPage.xaml",
+              "RelativeToolTip": "MainPage.xaml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAcwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-24T17:13:10.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Set.cs",
+              "DocumentMoniker": "C:\\Users\\nache\\OneDrive\\Escritorio\\TrainingSesionApp\\Set.cs",
+              "RelativeDocumentMoniker": "Set.cs",
+              "ToolTip": "C:\\Users\\nache\\OneDrive\\Escritorio\\TrainingSesionApp\\Set.cs",
+              "RelativeToolTip": "Set.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:38:22.181Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
